@@ -20,6 +20,6 @@ I work at the intersection of **Technical SEO**, **organic revenue attribution**
 
 ---
 
-### Public Showcase Repositories
-1. **[technical-seo-validator](https://github.com/jacks9799/technical-seo-validator)** | Zero-dependency Python 3 CLI + unit tests + GitHub Actions CI that validates `<head>` HTML, meta lengths, `H1 -> H3` outlines, canonicals, JSON-LD, images, links, and staging/production `noindex` guardrails.
-2. **[jacks9799.github.io](https://github.com/jacks9799/jacks9799.github.io)** | My personal portfolio built statically in Astro 5 with self-hosted `@fontsource` fonts, AVIF/WebP anonymized GSC/lead charts, single-source JSON-LD schema, and an automated GitHub Actions SEO CI & Pages deploy pipeline.
+### Public Showcase
+1. **[jacks9799.github.io](https://jacks9799.github.io/)** | Live static portfolio and ATS resume featuring anonymized GSC/lead charts, single-source JSON-LD schema, and strict on-page SEO (source code maintained privately).
+2. **[technical-seo-validator](https://github.com/jacks9799/technical-seo-validator)** | Architecture overview and CLI output showcase for my private Python Technical SEO quality gate (live walkthrough available in interviews).
