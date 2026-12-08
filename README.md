@@ -1,6 +1,6 @@
 # Hi, I'm Joel A. Jackson
 
-**Remote Technical SEO & Growth Systems Specialist** | Electronic Engineer (UNITEC) | Bilingual EN/ES (CST / UTC-6)
+**Remote Technical SEO & Growth Systems Specialist** | Electronic Engineer (UNITEC) | Bilingual EN/ES · UTC-6 year-round (≈ U.S. Central/Mountain)
 
 I work at the intersection of **Technical SEO**, **organic revenue attribution**, and **Python/CI automation**. I have managed up to 26 active U.S. SEO accounts at once, cleaned up 300+ URL cannibalization issues, and built Python validators and SQL/Power BI reporting workflows that cut out repetitive manual mistakes.
 
@@ -12,7 +12,7 @@ I work at the intersection of **Technical SEO**, **organic revenue attribution**
 
 ---
 
-### Selected Verified Wins (Anonymized U.S. Accounts)
+### Selected Anonymized Wins (U.S. Accounts)
 - **Ground-up U.S. plumbing SEO build:** Grew 90-day clicks `+220.6%` and scaled to `1,933` total leads, `714` quotable leads, `$3.02M` quoted pipeline, and `$490.8K` closed sales (Dec 2025 to Sep 2026).
 - **300+ URL cannibalization cleanup (franchise):** Restored the core brand term to Page 1 of Google and lifted organic quotable leads `+378%` (`9` to `43`, Jan to Aug 2026).
 - **Seasonal paving demand capture:** Grew Q1 clicks `+156.2%` and Q1 quotable leads `+1,500%` (`1` to `16`, `$245.0K` quotes), reaching `$1.05M` cumulative sales.
